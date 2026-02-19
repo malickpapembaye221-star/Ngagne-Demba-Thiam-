@@ -1,8 +1,4 @@
 import streamlit as st
-import pandas as pd
-import plotly.express as px
-from streamlit_folium import folium_static
-import folium
 
 # --- CONFIGURATION ---
 st.set_page_config(page_title="CV Interactif | Fatou Gaye", page_icon="🌍", layout="wide")
@@ -110,4 +106,5 @@ with tab2:
 st.markdown("---")
 if st.button('📩 Me contacter pour une opportunité'):
     st.balloons()
+
     st.write("Merci ! Envoyez-moi un mail à : Papathiam204@gmail.com")
